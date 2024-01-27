@@ -7,7 +7,7 @@
 ## التجارب التي اجريت
 |اسم التجربة| الوصف | النتيجة bleu score  |
 | ----------- | ----------- | -----------
-| bert2gpt      | english encoder concatenated to arabic decoder to  formulate encoder-decoder models    |       8   |
+| bert2gpt      | english encoder concatenated to arabic decoder to  formulate encoder-decoder model    |       8   |
 | Paragraph   | Text        |          |
 
 
